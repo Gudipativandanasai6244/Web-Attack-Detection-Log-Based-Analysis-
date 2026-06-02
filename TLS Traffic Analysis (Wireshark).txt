@@ -1,0 +1,7 @@
+TLS Traffic Analysis (Wireshark)
+
+source IP : 10.254.151.196
+Destination IP : 13.107.137.11
+Protocol : TLSv1.2
+Length : 1354 bytes
+INFO : Application Data

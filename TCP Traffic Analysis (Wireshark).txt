@@ -1,0 +1,7 @@
+TCP Traffic Analysis (Wireshark)
+
+source IP : 2620:1ec:46::254
+Destination IP : 2409:40f0:2027:5220
+Protocol : TCP 
+Length : 74 bytes
+INFO : 443 t0 59982 [FIN, ACK] seq=32 ACK=1 win=139 Len=0

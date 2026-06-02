@@ -1,0 +1,30 @@
+DNS.1 Traffic Analysis (Wireshark)
+
+Protocol: DNS
+Source IP: 10.254.151.196
+Destination IP: 10.254.151.212
+Length: 98 bytes
+Info: Standard query A google.com
+
+Analysis:
+DNS request was generated to resolve the domain name "google.com" into its corresponding IP address. The DNS server responded with the resolved IP, enabling the system to establish a secure HTTPS connection.
+
+Result:
+Normal Web Browsing Activity (No suspicious behavior detected)
+
+
+
+DNS.1 Traffic Analysis (Wireshark)
+
+Protocol: DNS
+Source IP: 10.254.151.196
+Destination IP: 10.254.151.212
+Length: 92 bytes
+Info: Standard query A gvt2.com
+
+Analysis:
+DNS request was generated to resolve the domain name "gvt2.com" into its corresponding IP address. The DNS server responded with the resolved IP, enabling the system to establish a secure HTTPS connection.
+
+Result:
+Normal Web Browsing Activity (No suspicious behavior detected)
+

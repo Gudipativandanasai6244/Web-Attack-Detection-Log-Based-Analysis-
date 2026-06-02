@@ -1,0 +1,8 @@
+Http traffic Analysis(Wireshark)
+
+Source IP → 2409:40f0:2027:5220
+Destination IP → 2a04:4e42:8d::684
+Protocol → HTTP
+Length → 355 bytes
+Info →  GET/msdownload/update/v3/static/trusted/en/authrootstl.cab?112c8282829f2b041 HTTP/1.1
+URL  →  GET/msdownload/update/v3/static/trusted/en/authrootstl.cab

@@ -1,0 +1,29 @@
+DNS Traffic Analysis (Wireshark)
+
+Protocol: DNS
+Source IP: 10.64.45.196
+Destination IP: 10.64.45.146
+Length: 105 bytes
+Info: Standard query A sharepoint.com
+
+Analysis:
+DNS request was generated to resolve the domain name "sharepoint.com" into its corresponding IP address. The DNS server responded with the resolved IP, enabling the system to establish a secure HTTPS connection.
+
+Result:
+Normal Web Browsing Activity (No suspicious behavior detected)
+
+
+DNS Traffic Analysis (Wireshark)
+
+Protocol: DNS
+Source IP: 10.64.45.196
+Destination IP: 10.64.45.146
+Length: 90 bytes
+Info: Standard query A microsoft.com
+
+Analysis:
+DNS request was generated to resolve the domain name "microsoft.com" into its corresponding IP address. The DNS server responded with the resolved IP, enabling the system to establish a secure HTTPS connection.
+
+Result:
+Normal Web Browsing Activity (No suspicious behavior detected)
+
